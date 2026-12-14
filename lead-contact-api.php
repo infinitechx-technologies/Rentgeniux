@@ -5,6 +5,7 @@
  */
 declare(strict_types=1);
 
+ini_set('display_errors', '0');
 session_start();
 header('Content-Type: application/json; charset=UTF-8');
 
@@ -236,7 +237,8 @@ if ($action === 'submit_lead') {
         respond(403, false, 'Email OTP verification is required before submitting.');
     }
 
-    if (mb_strlen($message) > 1000) {
+    $msgLen = function_exists('mb_strlen') ? mb_strlen($message) : strlen($message);
+    if ($msgLen > 1000) {
         respond(400, false, 'Message must be 1000 characters or fewer.');
     }
 
