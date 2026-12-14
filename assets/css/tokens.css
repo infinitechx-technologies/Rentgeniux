@@ -1,0 +1,94 @@
+/* ==========================================================================
+   RentGeniux — Design Tokens
+   Primary Color: #4b56b2 (Indigo) + Pairing Violet (#7c6cf6) & Teal (#14b8a6)
+   Typography: Space Grotesk (Display) + Plus Jakarta Sans (Body)
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Brand Palette (#4b56b2 Primary & Pairings) */
+  --rg-primary: #4B56B2;
+  --rg-primary-dark: #3B4496;
+  --rg-primary-light: #6C76D6;
+  --rg-primary-soft: #EEF0FA;
+
+  --rg-violet-500: #7C6CF6;
+  --rg-cyan-500: #22B8CF;
+  --rg-teal-500: #14B8A6;
+  --rg-mint-300: #5EEAD4;
+
+  /* Deep Indigo-Slate Dark Surfaces */
+  --rg-navy-950: #0C0F24;
+  --rg-navy-900: #141938;
+  --rg-navy-800: #1E254F;
+  --rg-navy-700: #2A3368;
+
+  /* Neutrals */
+  --rg-white: #FFFFFF;
+  --rg-slate-50: #F7F8FC;
+  --rg-slate-100: #EEF0F8;
+  --rg-slate-200: #E2E5F1;
+  --rg-slate-300: #CBD1E3;
+  --rg-slate-400: #949CB8;
+  --rg-slate-500: #646D8A;
+  --rg-slate-600: #4A5270;
+  --rg-slate-700: #333A56;
+  --rg-slate-800: #1E243B;
+  --rg-slate-900: #121629;
+
+  /* Semantic Surfaces & Text */
+  --bg-page: var(--rg-white);
+  --bg-subtle: var(--rg-slate-50);
+  --bg-card: var(--rg-white);
+  --bg-dark: var(--rg-navy-950);
+  --bg-dark-elevated: var(--rg-navy-900);
+
+  --text-primary: var(--rg-slate-900);
+  --text-secondary: var(--rg-slate-600);
+  --text-muted: var(--rg-slate-500);
+  --text-on-dark: var(--rg-white);
+  --text-on-dark-muted: #B6BED9;
+
+  --border-subtle: rgba(75, 86, 178, 0.11);
+  --border-strong: rgba(75, 86, 178, 0.22);
+  --border-dark: rgba(255, 255, 255, 0.11);
+
+  /* Gradients */
+  --grad-brand: linear-gradient(135deg, #4B56B2 0%, #6C76D6 55%, #22B8CF 100%);
+  --grad-hero: radial-gradient(circle at 18% 20%, rgba(75, 86, 178, 0.42) 0%, transparent 50%),
+               radial-gradient(circle at 84% 16%, rgba(124, 108, 246, 0.26) 0%, transparent 46%),
+               radial-gradient(circle at 70% 85%, rgba(20, 184, 166, 0.14) 0%, transparent 45%),
+               linear-gradient(180deg, #0C0F24 0%, #141938 100%);
+  --grad-accounting: radial-gradient(circle at 84% 20%, rgba(34, 184, 207, 0.24) 0%, transparent 50%),
+                     radial-gradient(circle at 16% 80%, rgba(75, 86, 178, 0.45) 0%, transparent 52%),
+                     linear-gradient(135deg, #13183A 0%, #272E6E 55%, #1A3A5C 100%);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(18, 22, 41, 0.05);
+  --shadow-md: 0 12px 32px -8px rgba(75, 86, 178, 0.12);
+  --shadow-lg: 0 24px 60px -15px rgba(75, 86, 178, 0.18);
+  --shadow-glow: 0 0 0 1px rgba(75, 86, 178, 0.28), 0 20px 50px -12px rgba(75, 86, 178, 0.35);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Layout */
+  --container-max: 1240px;
+  --header-height: 76px;
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+
+  /* Motion & Spring Curves */
+  --ease-spring: cubic-bezier(0.22, 1.28, 0.36, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 220ms;
+  --dur-base: 420ms;
+  --dur-slow: 780ms;
+}

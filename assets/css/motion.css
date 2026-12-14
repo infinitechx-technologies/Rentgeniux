@@ -1,0 +1,119 @@
+/* ==========================================================================
+   RentGeniux — Motion, Spring Text Reveal & Micro-Interactions
+   ========================================================================== */
+
+/* ---------- Spring Text Reveal ---------- */
+.spring-word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.spring-word {
+  display: inline-block;
+  transform: translate3d(0, 115%, 0) rotate(2.5deg);
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: transform 780ms var(--ease-spring),
+              opacity 520ms var(--ease-out-expo);
+  transition-delay: var(--spring-delay, 0ms);
+}
+
+[data-spring-text].is-revealed .spring-word {
+  transform: translate3d(0, 0, 0) rotate(0deg);
+  opacity: 1;
+}
+
+/* Preserve gradient text on split words */
+.text-gradient .spring-word {
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- Scroll Reveal ---------- */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0) scale(0.985);
+  transition: opacity 700ms var(--ease-out-expo),
+              transform 820ms var(--ease-spring);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: transform, opacity;
+}
+
+[data-reveal="left"] {
+  transform: translate3d(-32px, 0, 0);
+}
+
+[data-reveal="right"] {
+  transform: translate3d(32px, 0, 0);
+}
+
+[data-reveal="scale"] {
+  transform: scale(0.94);
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* ---------- Interactive Spotlight Card ---------- */
+[data-spotlight] {
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+}
+
+[data-spotlight]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    420px circle at var(--mouse-x) var(--mouse-y),
+    rgba(75, 86, 178, 0.11),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 320ms ease;
+  pointer-events: none;
+}
+
+[data-spotlight]:hover::before {
+  opacity: 1;
+}
+
+/* ---------- Floating Keyframe ---------- */
+@keyframes rg-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.rg-float {
+  animation: rg-float 5.5s ease-in-out infinite;
+}
+
+.rg-float--delayed {
+  animation: rg-float 6.2s ease-in-out 1.2s infinite;
+}
+
+/* ---------- Reduced Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .spring-word,
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .rg-float,
+  .rg-float--delayed {
+    animation: none !important;
+  }
+}

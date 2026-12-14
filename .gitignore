@@ -1,0 +1,14 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & Temp
+*.log
+error_log
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
