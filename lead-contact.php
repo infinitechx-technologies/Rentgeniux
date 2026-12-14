@@ -59,25 +59,32 @@ $baseUrl = ($basePath === '' ? '' : $basePath) . '/';
           </p>
 
           <ul class="lead-info__list">
-            <li class="lead-info__item" data-reveal style="--reveal-delay: 180ms;">
-              <span class="lead-info__icon"><i class="ti ti-phone-check"></i></span>
+            <li class="lead-info__item" data-reveal style="--reveal-delay: 160ms;">
+              <span class="lead-info__icon"><i class="ti ti-building"></i></span>
               <div>
-                <strong>US Direct Support</strong>
-                Fast response from our US property software specialists.
+                <strong>Manage Properties</strong>
+                Track and manage all your properties effortlessly.
               </div>
             </li>
-            <li class="lead-info__item" data-reveal style="--reveal-delay: 240ms;">
-              <span class="lead-info__icon"><i class="ti ti-mail-check"></i></span>
+            <li class="lead-info__item" data-reveal style="--reveal-delay: 210ms;">
+              <span class="lead-info__icon"><i class="ti ti-messages"></i></span>
               <div>
-                <strong>OTP-Verified Email</strong>
-                Instant one-time code ensures your enquiry reaches the right inbox.
+                <strong>Engage Tenants</strong>
+                Communicate and serve tenants better.
               </div>
             </li>
-            <li class="lead-info__item" data-reveal style="--reveal-delay: 300ms;">
-              <span class="lead-info__icon"><i class="ti ti-clock-bolt"></i></span>
+            <li class="lead-info__item" data-reveal style="--reveal-delay: 260ms;">
+              <span class="lead-info__icon"><i class="ti ti-tool"></i></span>
               <div>
-                <strong>Tailored Walkthrough</strong>
-                See automated rent collection, screening, and accounting in action.
+                <strong>Handle Maintenance</strong>
+                Resolve requests faster and smarter.
+              </div>
+            </li>
+            <li class="lead-info__item" data-reveal style="--reveal-delay: 310ms;">
+              <span class="lead-info__icon"><i class="ti ti-trending-up"></i></span>
+              <div>
+                <strong>Grow Your Business</strong>
+                Get insights and scale with confidence.
               </div>
             </li>
           </ul>
